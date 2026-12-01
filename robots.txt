@@ -1,5 +1,7 @@
 User-agent: *
 
+Disallow: /accessibility/
+
 Disallow: /privacy/
 
 
@@ -10,6 +12,5 @@ Disallow: /*.json$
 Disallow: /*.xml$
 
 Sitemap: https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/sitemap.xml
-
 
 llms-txt: https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/llms.txt

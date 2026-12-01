@@ -2406,7 +2406,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(225,223,219)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(207,205,202)",
+          12,
+          "rgb(225,223,219)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -2438,9 +2450,9 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
           1
         ],
         "line-gap-width": [
@@ -2465,7 +2477,7 @@
           120
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -2510,7 +2522,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(240,204,173)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(233,172,119)",
+          12,
+          "rgb(240,204,173)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -2540,9 +2564,9 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
           1
         ],
         "line-gap-width": [
@@ -2553,10 +2577,10 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          11,
+          0.75,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -2565,7 +2589,7 @@
           38
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -2604,7 +2628,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(240,204,173)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(233,172,119)",
+          12,
+          "rgb(240,204,173)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -2613,6 +2649,12 @@
           [
             "zoom"
           ],
+          6,
+          0,
+          7,
+          0.5,
+          10,
+          0.5,
           11,
           0.5,
           12,
@@ -2634,9 +2676,9 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
           1
         ],
         "line-gap-width": [
@@ -2647,10 +2689,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          6,
+          0,
+          7,
+          0.75,
+          10,
+          2.25,
           14,
-          2,
+          3.75,
           16,
           5,
           18,
@@ -2659,7 +2705,7 @@
           38
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -2698,7 +2744,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(240,204,173)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(233,172,119)",
+          12,
+          "rgb(240,204,173)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -2707,6 +2765,12 @@
           [
             "zoom"
           ],
+          5,
+          0,
+          6,
+          0.5,
+          10,
+          0.5,
           11,
           0.5,
           12,
@@ -2728,9 +2792,9 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
           1
         ],
         "line-gap-width": [
@@ -2741,10 +2805,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          5,
+          0,
+          6,
+          0.75,
+          10,
+          3,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -2753,7 +2821,7 @@
           38
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {
@@ -4209,7 +4277,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(252,250,248)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(255,255,255)",
+          12,
+          "rgb(252,250,248)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -4239,13 +4319,15 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
+          1,
+          12,
           0.4
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -4290,7 +4372,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(252,241,202)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(255,238,170)",
+          12,
+          "rgb(252,241,202)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -4299,10 +4393,10 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          11,
+          0.75,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -4318,13 +4412,17 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
+          1,
+          11,
+          1,
+          12,
           0.4
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -4363,7 +4461,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(252,241,202)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(255,238,170)",
+          12,
+          "rgb(252,241,202)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -4372,10 +4482,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          6,
+          0,
+          7,
+          0.75,
+          10,
+          2.25,
           14,
-          2,
+          3.75,
           16,
           5,
           18,
@@ -4391,13 +4505,17 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
+          1,
+          11,
+          1,
+          12,
           0.4
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -4436,7 +4554,19 @@
         "line-cap": "round"
       },
       "paint": {
-        "line-color": "rgb(252,222,183)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(255,204,136)",
+          12,
+          "rgb(252,222,183)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -4445,10 +4575,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          5,
+          0,
+          6,
+          0.75,
+          10,
+          3,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -4464,13 +4598,17 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
+          1,
+          11,
+          1,
+          12,
           0.4
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {
@@ -6284,13 +6422,13 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -6352,10 +6490,10 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          11,
+          1.75,
           14,
-          3,
+          4,
           16,
           7,
           18,
@@ -6371,13 +6509,13 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -6433,10 +6571,14 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          6,
+          0,
+          7,
+          1.75,
+          10,
+          3.25,
           14,
-          3,
+          4.75,
           16,
           7,
           18,
@@ -6452,13 +6594,13 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -6514,10 +6656,14 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          5,
+          0,
+          6,
+          1.75,
+          10,
+          4,
           14,
-          3,
+          4,
           16,
           7,
           18,
@@ -6533,13 +6679,13 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
           1
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {
@@ -7976,13 +8122,13 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -8044,10 +8190,10 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          11,
+          0.75,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -8063,13 +8209,13 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -8125,10 +8271,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          6,
+          0,
+          7,
+          0.75,
+          10,
+          2.25,
           14,
-          2,
+          3.75,
           16,
           5,
           18,
@@ -8144,13 +8294,13 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -8206,10 +8356,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          5,
+          0,
+          6,
+          0.75,
+          10,
+          3,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -8225,13 +8379,13 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
           1
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {
@@ -10238,9 +10392,9 @@
           [
             "zoom"
           ],
-          13,
+          11,
           0,
-          14,
+          12,
           0.5
         ],
         "line-width": [
@@ -10251,10 +10405,10 @@
           [
             "zoom"
           ],
-          12,
-          3,
+          11,
+          3.75,
           14,
-          4,
+          6,
           16,
           10,
           18,
@@ -10263,7 +10417,7 @@
           56
         ]
       },
-      "minzoom": 13,
+      "minzoom": 11,
       "source": "versatiles-shortbread"
     },
     {
@@ -10311,9 +10465,9 @@
           [
             "zoom"
           ],
-          13,
+          11,
           0,
-          14,
+          12,
           0.5
         ],
         "line-width": [
@@ -10324,10 +10478,14 @@
           [
             "zoom"
           ],
-          12,
-          3,
+          6,
+          0,
+          7,
+          3.75,
+          10,
+          5.25,
           14,
-          4,
+          6.75,
           16,
           10,
           18,
@@ -10336,7 +10494,7 @@
           56
         ]
       },
-      "minzoom": 13,
+      "minzoom": 11,
       "source": "versatiles-shortbread"
     },
     {
@@ -10384,9 +10542,9 @@
           [
             "zoom"
           ],
-          12,
+          11,
           0,
-          13,
+          12,
           0.5
         ],
         "line-width": [
@@ -10397,10 +10555,14 @@
           [
             "zoom"
           ],
-          12,
-          3,
+          5,
+          0,
+          6,
+          3.75,
+          10,
+          6,
           14,
-          4,
+          6,
           16,
           10,
           18,
@@ -10409,7 +10571,7 @@
           56
         ]
       },
-      "minzoom": 12,
+      "minzoom": 11,
       "source": "versatiles-shortbread"
     },
     {
@@ -11283,7 +11445,19 @@
         "line-cap": "butt"
       },
       "paint": {
-        "line-color": "rgb(217,217,217)",
+        "line-color": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          "rgb(207,205,202)",
+          12,
+          "rgb(217,217,217)"
+        ],
         "line-width": [
           "interpolate",
           [
@@ -11313,13 +11487,13 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -11373,10 +11547,10 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          11,
+          1.75,
           14,
-          3,
+          4,
           16,
           7,
           18,
@@ -11392,13 +11566,13 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -11446,10 +11620,14 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          6,
+          0,
+          7,
+          1.75,
+          10,
+          3.25,
           14,
-          3,
+          4.75,
           16,
           7,
           18,
@@ -11465,13 +11643,13 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -11519,10 +11697,14 @@
           [
             "zoom"
           ],
-          12,
-          2,
+          5,
+          0,
+          6,
+          1.75,
+          10,
+          4,
           14,
-          3,
+          4,
           16,
           7,
           18,
@@ -11538,13 +11720,13 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
           1
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {
@@ -12849,13 +13031,13 @@
           [
             "zoom"
           ],
-          13,
+          10,
           0,
-          14,
+          11,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 10,
       "source": "versatiles-shortbread"
     },
     {
@@ -12909,10 +13091,10 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          11,
+          0.75,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -12928,13 +13110,13 @@
           [
             "zoom"
           ],
-          13,
+          8,
           0,
-          14,
+          9,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 8,
       "source": "versatiles-shortbread"
     },
     {
@@ -12982,10 +13164,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          6,
+          0,
+          7,
+          0.75,
+          10,
+          2.25,
           14,
-          2,
+          3.75,
           16,
           5,
           18,
@@ -13001,13 +13187,13 @@
           [
             "zoom"
           ],
-          13,
+          6,
           0,
-          14,
+          7,
           1
         ]
       },
-      "minzoom": 13,
+      "minzoom": 6,
       "source": "versatiles-shortbread"
     },
     {
@@ -13055,10 +13241,14 @@
           [
             "zoom"
           ],
-          12,
-          1,
+          5,
+          0,
+          6,
+          0.75,
+          10,
+          3,
           14,
-          2,
+          3,
           16,
           5,
           18,
@@ -13074,13 +13264,13 @@
           [
             "zoom"
           ],
-          12,
+          5,
           0,
-          13,
+          6,
           1
         ]
       },
-      "minzoom": 12,
+      "minzoom": 5,
       "source": "versatiles-shortbread"
     },
     {

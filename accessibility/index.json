@@ -1,0 +1,39 @@
+{"meta": {"date": "0001-01-01 00:00:00 +0000 UTC", "title": "Barrierefreiheitserklärung", "type": "<no value>" }, "images": {}, "content": "<p>Stand: 1. Dezember 2026</p>
+<p>Der Betreiber dieser Website ist bemüht, die Website barrierefrei zugänglich zu machen. Als rein privates, nicht-kommerzielles Projekt besteht keine gesetzliche Pflicht zur Veröffentlichung einer Barrierefreiheitserklärung; diese Erklärung wird freiwillig bereitgestellt.</p>
+<h2 id="beschreibung-der-website">Beschreibung der Website</h2>
+<p>Diese Erklärung bezieht sich auf Websites, die mit dem Projektemacher Base Theme erstellt werden (Hugo-Theme für Blogs und Dokumentationsseiten) sowie auf die mitgelieferte Beispielsite.</p>
+<h2 id="konformitätsstatus">Konformitätsstatus</h2>
+<p>Diese Website ist <strong>teilweise barrierefrei</strong>. Das bedeutet: Ein Großteil der Inhalte erfüllt die Anforderungen, einzelne Bereiche weisen noch Barrieren auf.</p>
+<p>Die Bewertung orientiert sich an den <strong>Web Content Accessibility Guidelines (WCAG) 2.1, Konformitätsstufe AA</strong>, wie sie von der BITV 2.0 und der Norm EN 301 549 vorgegeben sind.</p>
+<h2 id="umgesetzte-maßnahmen">Umgesetzte Maßnahmen</h2>
+<ul>
+<li>Skip-Link („Zum Inhalt springen&quot;) als erstes Element jeder Seite</li>
+<li>Semantische Landmarkstruktur: <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer role=&quot;contentinfo&quot;&gt;</code>, gelabelte Haupt- und Fußzeilennavigation, Seiten- und Inhaltsverzeichnisse</li>
+<li><code>lang</code>-Attribut für die Dokumentensprache; Sprachumschalter mit <code>hreflang</code> und <code>lang</code></li>
+<li>Tastaturbedienbares Hauptmenü als echtes Bedienelement mit Zustandsanzeige (<code>aria-expanded</code>), Escape-Schließen und Fokusrücksprung</li>
+<li>Sichtbare Fokusring-Markierung (<code>:focus-visible</code>) in Menü, Cookie-Hinweis, Iframe-Einwilligung sowie Code- und Shell-Blöcken</li>
+<li>Bewegungsreduktion: Übergänge nur bei <code>prefers-reduced-motion: no-preference</code></li>
+<li>Zoom-erhaltender Viewport ohne <code>user-scalable=no</code></li>
+<li>Alternativtexte mit Fallback auf Bildunterschrift oder Beitragstitel; dekorative Bilder mit <code>alt=&quot;&quot;</code></li>
+<li>Einwilligungs-Overlay (Opt-in) für externe Iframes, als Schalter mit Checkbox-Fallback</li>
+<li>Gelabelte Bedienelemente: Suche, Cookie-Hinweis, Audio-Player (<code>aria-pressed</code>), Karten, Diagramme und 3D-Leinwände</li>
+<li>Mehrsprachige Oberfläche (Deutsch und Englisch) mit vollständiger Übersetzung aller Bedienelemente</li>
+</ul>
+<h2 id="bekannte-einschränkungen">Bekannte Einschränkungen</h2>
+<ul>
+<li>Mehrere <code>&lt;h1&gt;</code>-Elemente pro Seite möglich (Seitenkopf plus Beitragstitel); verschachtelter Banner-Landmark im Kopfbereich</li>
+<li>Kein globales <code>:focus-visible</code>-System; der Bildvergleich entfernt die Fokusmarkierung ausdrücklich</li>
+<li>Kein Kontrastversprechen für nutzerüberschreibbare Farbpaletten; nur Skip-Link und Cookie-Schaltflächen sind kontrastgeprüft dokumentiert</li>
+<li>Fehlende Alt-Texte werden still als leer ausgegeben und sind von gewollt dekorativen Bildern nicht unterscheidbar</li>
+<li>Keine Video-Unterstützung, keine Untertitel, Audiodeskription oder Transkripte; der Audio-Player hat kein Transkript</li>
+<li>Keine Auszeichnung von Sprachwechseln innerhalb von Beiträgen (Mehrsprachigkeit nur auf Seitenebene)</li>
+<li>Diagramme (Mermaid) ohne Textalternative, Charts ohne Datentabelle, Karten ohne Listen-Alternative, 3D-Modelle ohne Textbeschreibung</li>
+<li>Cookie-Hinweis nicht als Dialog (kein Fokus-Trap); Sucheingabe ohne <code>&lt;label&gt;</code></li>
+<li>Inhalte Dritter liegen außerhalb des Einflusses der Website: IIIF-Viewer (Kasane, Tify), OpenLayers, PhotoSwipe, ECharts, Howler, PDF.js, Pagefind-Suchelemente sowie YouTube-, Mastodon- und Instagram-Einbettungen; deren Tastatur- und Screenreader-Verhalten kann das Theme nicht garantieren</li>
+<li>In älteren Beiträgen können nicht barrierefreie Elemente vorkommen (z. B. Sprachmischungen, fehlende Alternativen)</li>
+</ul>
+<h2 id="erstellung-der-erklärung">Erstellung der Erklärung</h2>
+<p>Diese Erklärung wurde am 1. Dezember 2026 erstellt. Die Bewertung beruht auf einer eigenen Prüfung (Selbsteinschätzung): manuelle Durchsicht der Seitenstrukturen, Tastaturnavigation sowie automatisierte Prüfung mit axe und Lighthouse (Referenzwerkzeuge, kein CI-Gate). Eine Überprüfung durch eine unabhängige Schlichtungsstelle hat nicht stattgefunden.</p>
+<h2 id="schlichtungsverfahren">Schlichtungsverfahren</h2>
+<p>Da es sich um ein privates Angebot ohne markt- oder verwaltungsrechtliche Pflichten handelt, ist kein Durchsetzungs- oder Schlichtungsverfahren nach dem Behindertengleichstellungsgesetz (BGG) vorgesehen.</p>
+<p class="small">Nach dem Vorbild der <a href="https://nebeleule.de/barrierefreiheit/">Barrierefreiheitserklärung von Nebeleule</a></p>"}

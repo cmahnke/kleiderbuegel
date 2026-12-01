@@ -16,9 +16,16 @@
 			<copyright>Kleiderbügel</copyright>
 		
 		
-			<lastBuildDate>Wed, 18 Nov 2026 14:28:10 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 11:55:58 +0100</lastBuildDate>
 		
 			<atom:link href="https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/tags/material-holz/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>fahning</title>
+				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/218/</link>
+				<pubDate>Tue, 01 Dec 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/218/</guid>
+				<description>&lt;p&gt;fahning&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Kleidung Sauer Frankfurt/M.</title>
 				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/217/</link>
@@ -186,13 +193,6 @@
 				<pubDate>Tue, 02 Jun 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
 				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/192/</guid>
 				<description></description>
-			</item>
-			<item>
-				<title>Verzapfter Steg verbürgt Haltbarkeit</title>
-				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/191/</link>
-				<pubDate>Tue, 26 May 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
-				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/191/</guid>
-				<description>&lt;p&gt;Verzapfter Steg verbürgt Haltbarkeit&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

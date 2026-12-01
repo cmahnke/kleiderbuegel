@@ -1,0 +1,39 @@
+{"meta": {"date": "0001-01-01 00:00:00 +0000 UTC", "title": "Accessibility statement", "type": "<no value>" }, "images": {}, "content": "<p>As of 1 December 2026</p>
+<p>The operator of this website strives to make the website accessible. As a purely private, non-commercial project, there is no legal obligation to publish an accessibility statement; this statement is provided voluntarily.</p>
+<h2 id="description-of-the-website">Description of the website</h2>
+<p>This statement covers websites built with the Projektemacher Base theme (a Hugo theme for blogs and documentation sites) as well as the bundled example site.</p>
+<h2 id="conformance-status">Conformance status</h2>
+<p>This website is <strong>partially accessible</strong>. This means that most content meets the requirements, but some areas still have barriers.</p>
+<p>The assessment is based on the <strong>Web Content Accessibility Guidelines (WCAG) 2.1, conformance level AA</strong>, as specified by BITV 2.0 and EN 301 549.</p>
+<h2 id="implemented-measures">Implemented measures</h2>
+<ul>
+<li>Skip link (&bdquo;Skip to content&ldquo;) as the first element of every page</li>
+<li>Semantic landmark structure: header, main, footer (<code>role=&quot;contentinfo&quot;</code>), labelled main and footer navigation, pagination and table of contents</li>
+<li><code>lang</code> attribute for the document language; language switcher with <code>hreflang</code> and <code>lang</code></li>
+<li>Keyboard-operable main menu as a real control with state indication (<code>aria-expanded</code>), Escape to close and focus return</li>
+<li>Visible focus rings (<code>:focus-visible</code>) in menu, cookie notice, iframe consent and code/shell blocks</li>
+<li>Reduced motion: transitions only under <code>prefers-reduced-motion: no-preference</code></li>
+<li>Zoom-preserving viewport (no <code>user-scalable=no</code>)</li>
+<li>Image alternatives with fallback to caption or post title; decorative images use <code>alt=&quot;&quot;</code></li>
+<li>Opt-in consent overlay for external iframes, as a switch with checkbox fallback</li>
+<li>Labelled controls: search, cookie notice, audio player (<code>aria-pressed</code>), maps, charts and 3D canvases</li>
+<li>Multilingual interface (German and English) with full translation of all controls</li>
+</ul>
+<h2 id="known-limitations">Known limitations</h2>
+<ul>
+<li>Multiple <code>&lt;h1&gt;</code> elements per page are possible (site header plus post title); nested banner landmark in the header area</li>
+<li>No global <code>:focus-visible</code> system; the image comparison explicitly removes the focus outline</li>
+<li>No contrast guarantee for user-overridable colour palettes; only the skip link and cookie buttons are documented as contrast-checked</li>
+<li>Missing alt text is silently emitted as empty and is indistinguishable from intentional decoration</li>
+<li>No video support, captions, audio description or transcripts; the audio player has no transcript</li>
+<li>No in-content language-change markup (multilingual only at page level)</li>
+<li>Diagrams (Mermaid) without text alternatives, charts without data tables, maps without list alternatives, 3D models without text descriptions</li>
+<li>Cookie notice is not a dialog (no focus trap); search input has no <code>&lt;label&gt;</code></li>
+<li>Third-party content is outside this website&rsquo;s control: IIIF viewers (Kasane, Tify), OpenLayers, PhotoSwipe, ECharts, Howler, PDF.js, Pagefind UI, and YouTube, Mastodon and Instagram embeds; the theme cannot guarantee their keyboard and screen-reader behaviour</li>
+<li>Older posts may contain non-accessible elements (e.g. language mixing, missing alternatives)</li>
+</ul>
+<h2 id="preparation-of-this-statement">Preparation of this statement</h2>
+<p>Created on 1 December 2026. Based on a self-assessment: manual review of page structures, keyboard navigation, and automated checks with axe and Lighthouse (reference tools, not a CI gate). No independent review by a conciliation body has taken place.</p>
+<h2 id="conciliation-procedure">Conciliation procedure</h2>
+<p>As this is a private offering with no market-law or administrative-law obligations, no enforcement or conciliation procedure under the German Disability Equality Act (BGG) applies.</p>
+<p class="small">Automatic translation</p>"}
