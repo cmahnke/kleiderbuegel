@@ -270,7 +270,14 @@ enableRobotsTXT = true
 
 [security]
   [security.http]
-    mediaTypes = ['^application/json$', '^application/json;\s?charset=[uU][tT][fF]-8$', '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$', '^application/sparql-results\+json$']
+    mediaTypes = [
+      '^application/json$',
+      '^application/json;\s?charset=[uU][tT][fF]-8$',
+      '^application/ld\+json$',
+      '^application/ld\+json;\s?charset=[uU][tT][fF]-8$',
+      '^application/sparql-results\+json$',
+      '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$'
+    ]
     urls = ['^https://query.wikidata.org/sparql.*', '^https://qlever\.dev/api/wikidata.*', 'https://www.wikidata.org', '^https://christianmahnke.de/*', '^https://static\.projektemacher\.org/.*']
 
   [security.exec]
