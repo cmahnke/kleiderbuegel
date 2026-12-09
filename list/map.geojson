@@ -3,6 +3,21 @@
   "features": [{
   "type": "Feature",
   "properties": {
+      "name": "Chemische Reinigung Sievers Bad Lauterberg",
+      "popupContent": "\u003cdiv class=\"geojsonPopup\"\u003e\n    \u003cdiv class=\"title\"\u003eChemische Reinigung Sievers Bad Lauterberg\u003c/div\u003e\n    \u003cdiv class=\"content\"\u003eChemische Reinigung Sievers Bad Lauterberg\u003c/div\u003e\u003cdiv class=\"popup-address certainty\"\u003eScharzfelder Straße 87, Bad Lauterberg\u003c/div\u003e\u003cdiv class=\"link\"\u003e\n      \u003ca target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/219/\"\u003eMehr lesen...\u003c/a\u003e\n    \u003c/div\u003e\n\u003c/div\u003e\n"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [10.449732,51.621001]
+  }
+}
+
+
+
+
+,{
+  "type": "Feature",
+  "properties": {
       "name": "fahning",
       "popupContent": "\u003cdiv class=\"geojsonPopup\"\u003e\n    \u003cdiv class=\"title\"\u003efahning\u003c/div\u003e\n    \u003cdiv class=\"content\"\u003efahning\u003c/div\u003e\u003cdiv class=\"popup-address certainty\"\u003eNeuer Wall 19, Hamburg\u003c/div\u003e\u003cdiv class=\"link\"\u003e\n      \u003ca target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/218/\"\u003eMehr lesen...\u003c/a\u003e\n    \u003c/div\u003e\n\u003c/div\u003e\n"
   },

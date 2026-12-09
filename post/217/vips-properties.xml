@@ -1,13 +1,13 @@
 <?xml version="1.0"?>
-<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2026-12-07T10:26:47.070686Z" version="8.18.5">
+<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2026-12-09T10:15:13.117076Z" version="8.18.5">
   <properties>
     <property>
       <name>width</name>
-      <value type="gint">3893</value>
+      <value type="gint">3869</value>
     </property>
     <property>
       <name>height</name>
-      <value type="gint">1553</value>
+      <value type="gint">1534</value>
     </property>
     <property>
       <name>bands</name>
