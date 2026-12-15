@@ -42,7 +42,7 @@ jobs:
       - name: Install required dependencies
         run: |
           ./scripts/github-setup.sh
-          npx puppeteer install chrome@latest
+          npx puppeteer browsers install chrome
 
       - name: Install Hugo
         run: |
