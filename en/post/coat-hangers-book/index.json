@@ -1,4 +1,4 @@
-{"meta": {"date": "2026-01-01 10:22:44 +0200 +0200", "title": "The Kleiderbügel Blog as a book", "type": "text" }, "images": {}, "content": "<p>Following the <a href="/post/kleiderbuegel-2025/"ZgotmplZ>revamp of the clothes hanger blog in autumn</a>, a collection catalogue is now also available.</p>
+{"meta": {"date": "2026-01-01 10:22:44 +0200 +0200", "title": "The Kleiderbügel Blog as a book", "type": "text" }, "images": {}, "content": "<p>Following the <a href="/post/kleiderbuegel-2025/">revamp of the clothes hanger blog in autumn</a>, a collection catalogue is now also available.</p>
 <div id="_pdf-8fec8ccc301218bf4738293910396d6f" class="pdf-preview"></div>
   <div id="_pdf-8fec8ccc301218bf4738293910396d6f-download" class="pdf-preview-download"></div>
   <script>
@@ -8,10 +8,9 @@
       pdfOpenParams: {
         zoom: '100%'
       },
-      fallbackLink: "<p class='pdf-preview-download-fallback'><a href='\/post\/coat-hangers-book\/\/post\/coat-hangers-book\/kleiderbuegel-2025.pdf'>Inline PDF display is not supported: PDF Download</a></p>"
-    };
+      fallbackLink: "<p class='pdf-preview-download-fallback'><a href='\/post\/coat-hangers-book\/\/post\/coat-hangers-book\/kleiderbuegel-2025.pdf'>Inline PDF display is not supported: PDF Download</a></p>"};
     window.addEventListener('DOMContentLoaded', (event) => {
-      PDFObject.embed("\/post\/coat-hangers-book\/\/post\/coat-hangers-book\/kleiderbuegel-2025.pdf", "#_pdf-8fec8ccc301218bf4738293910396d6f", options__pdf8fec8ccc301218bf4738293910396d6f);
+      addPDFViewer('#_pdf-8fec8ccc301218bf4738293910396d6f', '\/post\/coat-hangers-book\/\/post\/coat-hangers-book\/kleiderbuegel-2025.pdf', options__pdf8fec8ccc301218bf4738293910396d6f);
     });
   </script><a class="pdf-preview-download" href="/post/coat-hangers-book//post/coat-hangers-book/kleiderbuegel-2025.pdf" download>
       Download as PDF

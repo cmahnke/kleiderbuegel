@@ -3,6 +3,21 @@
   "features": [{
   "type": "Feature",
   "properties": {
+      "name": "Ernst Brendler",
+      "popupContent": "\u003cdiv class=\"geojsonPopup\"\u003e\n    \u003cdiv class=\"title\"\u003eErnst Brendler\u003c/div\u003e\n    \u003cdiv class=\"content\"\u003eErnst Brendler\n80\nJahre\nHamburg Admiralitätsstr. 1\u003c/div\u003e\u003cdiv class=\"popup-address certainty\"\u003eAdmiralitätsstr. 1, Hamburg\u003c/div\u003e\u003cdiv class=\"link\"\u003e\n      \u003ca target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/220/\"\u003eMehr lesen...\u003c/a\u003e\n    \u003c/div\u003e\n\u003c/div\u003e\n"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [9.984444,53.548438]
+  }
+}
+
+
+
+
+,{
+  "type": "Feature",
+  "properties": {
       "name": "Chemische Reinigung Sievers Bad Lauterberg",
       "popupContent": "\u003cdiv class=\"geojsonPopup\"\u003e\n    \u003cdiv class=\"title\"\u003eChemische Reinigung Sievers Bad Lauterberg\u003c/div\u003e\n    \u003cdiv class=\"content\"\u003eChemische Reinigung Sievers Bad Lauterberg\u003c/div\u003e\u003cdiv class=\"popup-address certainty\"\u003eScharzfelder Straße 87, Bad Lauterberg\u003c/div\u003e\u003cdiv class=\"link\"\u003e\n      \u003ca target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/219/\"\u003eMehr lesen...\u003c/a\u003e\n    \u003c/div\u003e\n\u003c/div\u003e\n"
   },

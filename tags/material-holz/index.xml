@@ -16,9 +16,16 @@
 			<copyright>Kleiderbügel</copyright>
 		
 		
-			<lastBuildDate>Wed, 09 Dec 2026 11:09:42 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 11:57:15 +0100</lastBuildDate>
 		
 			<atom:link href="https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/tags/material-holz/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ernst Brendler</title>
+				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/220/</link>
+				<pubDate>Tue, 15 Dec 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/220/</guid>
+				<description>&lt;p&gt;Ernst Brendler&#xA;80&#xA;Jahre&#xA;Hamburg Admiralitätsstr. 1&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Chemische Reinigung Sievers Bad Lauterberg</title>
 				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/219/</link>
@@ -186,13 +193,6 @@
 				<pubDate>Tue, 16 Jun 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
 				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/194/</guid>
 				<description>&lt;p&gt;Modern&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Alpenhorst</title>
-				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/193/</link>
-				<pubDate>Tue, 09 Jun 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
-				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/193/</guid>
-				<description>&lt;p&gt;Alpenhorst&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
