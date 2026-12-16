@@ -1,4 +1,5 @@
 import 'ts/iframe-consent';
+import 'ts/pdf-viewer';
 //import { fullscreen } from './fullscreen.js';
 import Swiper from 'swiper';
 import { A11y, Navigation, Scrollbar, Keyboard, Mousewheel } from 'swiper/modules';
