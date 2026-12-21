@@ -1,0 +1,72 @@
+{{- /* Site-local override of the theme's print/footnotes.html, forked from
+  projektemacher-base b6709a8 (the recorded submodule gitlink). The theme
+  version expects the ordered slice-of-dicts store written by its footnote
+  shortcode (key/number/kind plus text/label/content/url/isbn) and sorts it
+  by "number". This site's layouts/_markup/render-link.print.html still
+  writes the legacy id->text map (Store.SetInMap) with pre-rendered HTML
+  values, so both formats are normalized to numbered entries here: map
+  entries become kind="raw" (printed as-is, as the old theme version did),
+  slice entries keep the theme rendering. The store is deleted afterwards
+  so entries never leak into other pages or output formats.
+
+  Residual risk: if the footnote shortcode is ever used on a print-rendered
+  page together with markdown links, the two producers themselves clash on
+  store type/numbering before this partial runs — migrate
+  render-link.print.html to structured entries then. Re-sync this file on
+  future theme bumps of print/footnotes.html. */ -}}
+{{- $domains := dict "xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de" "kleiderbügel.blaufusstölpel.de" -}}
+{{- $context := . -}}
+{{- with .Page.Store.Get "footnotes" -}}
+    {{- $entries := slice -}}
+    {{- if reflect.IsMap . -}}
+        {{- range $key, $value := . -}}
+            {{- $entries = $entries | append (dict "number" (int $key) "kind" "raw" "html" $value) -}}
+        {{- end -}}
+    {{- else -}}
+        {{- $entries = . -}}
+    {{- end -}}
+    {{- $entries = sort $entries "number" "asc" -}}
+    <div class="footnote-container">
+        {{- range $entries -}}
+            {{- if eq .kind "raw" -}}
+                {{- $note := .html -}}
+                {{- range $from, $to := $domains -}}
+                    {{- $note = replace $note $from $to -}}
+                {{- end -}}
+                {{- if strings.Contains $note "xn--" -}}
+                    {{- warnf "[print/footnotes.html] Invalid Punicode domain name in footnote: %s for post %s" .html $context.RelPermalink -}}
+                {{- end -}}
+                <span class="footnote-number">{{ .number }}</span>: <span class="footnote-content">{{ $note | safeHTML }}</span><br/>
+            {{- else if eq .kind "text" -}}
+                {{- $note := .text | markdownify -}}
+                {{- range $from, $to := $domains -}}
+                    {{- $note = replace $note $from $to -}}
+                {{- end -}}
+                {{- if strings.Contains $note "xn--" -}}
+                    {{- warnf "[print/footnotes.html] Invalid Punicode domain name in footnote: %s for post %s" .text $context.RelPermalink -}}
+                {{- end -}}
+                <span class="footnote-number">{{ .number }}</span>: <span class="footnote-content">{{ $note | safeHTML }}</span><br/>
+            {{- else -}}
+                {{- $note := "" -}}
+                {{- with .label -}}{{- $note = printf "<span style=\"font-weight: bold;\">%s</span>" . -}}{{- end -}}
+                {{- with .content -}}
+                    {{- if $note -}}{{- $note = printf "%s: %s" $note . -}}{{- else -}}{{- $note = . -}}{{- end -}}
+                {{- end -}}
+                {{- with .isbn -}}
+                    {{- if $note -}}{{- $note = printf "%s — ISBN %s" $note . -}}{{- else -}}{{- $note = printf "ISBN %s" . -}}{{- end -}}
+                {{- end -}}
+                {{- with .url -}}
+                    {{- if $note -}}{{- $note = printf "%s — <a href=\"%s\">%s</a>" $note . . -}}{{- else -}}{{- $note = printf "<a href=\"%s\">%s</a>" . . -}}{{- end -}}
+                {{- end -}}
+                {{- range $from, $to := $domains -}}
+                    {{- $note = replace $note $from $to -}}
+                {{- end -}}
+                {{- if strings.Contains $note "xn--" -}}
+                    {{- warnf "[print/footnotes.html] Invalid Punicode domain name in footnote: %s for post %s" .label $context.RelPermalink -}}
+                {{- end -}}
+                <span class="footnote-number">{{ .number }}</span>: <span class="footnote-content">{{ $note | safeHTML }}</span><br/>
+            {{- end -}}
+        {{- end -}}
+    </div>
+{{- end -}}
+{{- .Page.Store.Delete "footnotes" -}}
