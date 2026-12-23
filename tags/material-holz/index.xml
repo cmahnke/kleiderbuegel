@@ -16,9 +16,16 @@
 			<copyright>Kleiderbügel</copyright>
 		
 		
-			<lastBuildDate>Mon, 21 Dec 2026 12:28:53 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 11:04:53 +0100</lastBuildDate>
 		
 			<atom:link href="https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/tags/material-holz/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ruwe Superior</title>
+				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/221/</link>
+				<pubDate>Tue, 22 Dec 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/221/</guid>
+				<description>&lt;p&gt;ruwe&#xA;Superior&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Ernst Brendler</title>
 				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/220/</link>
@@ -186,13 +193,6 @@
 				<pubDate>Tue, 23 Jun 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
 				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/195/</guid>
 				<description>&lt;p&gt;Rosbach &amp;amp; Risse&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Modern</title>
-				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/194/</link>
-				<pubDate>Tue, 16 Jun 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
-				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/194/</guid>
-				<description>&lt;p&gt;Modern&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
