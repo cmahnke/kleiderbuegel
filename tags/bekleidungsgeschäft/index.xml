@@ -16,9 +16,16 @@
 			<copyright>Kleiderbügel</copyright>
 		
 		
-			<lastBuildDate>Mon, 28 Dec 2026 11:06:36 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 29 Dec 2026 13:09:39 +0100</lastBuildDate>
 		
 			<atom:link href="https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/tags/bekleidungsgesch%C3%A4ft/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>C. &amp; A. Brenninkmeyer, Bremen</title>
+				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/222/</link>
+				<pubDate>Tue, 29 Dec 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
+				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/222/</guid>
+				<description>&lt;p&gt;C. &amp;amp; A. Brenninkmeyer, Bremen, Am Brill 8-12.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Ernst Brendler</title>
 				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/220/</link>
@@ -186,13 +193,6 @@
 				<pubDate>Tue, 10 Feb 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
 				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/176/</guid>
 				<description>&lt;p&gt;August Wellhölter Herford, Alter Markt II&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Ludwig Beck München</title>
-				<link>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/175/</link>
-				<pubDate>Tue, 03 Feb 2026 12:47:44 +0200</pubDate><author>mail@christianmahnke.de (Christian Mahnke)</author>
-				<guid>https://xn--kleiderbgel-0hb.xn--blaufusstlpel-qmb.de/post/175/</guid>
-				<description>&lt;p&gt;Ludwig&#xA;Beck&#xA;Am Rathauseck&#xA;München&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

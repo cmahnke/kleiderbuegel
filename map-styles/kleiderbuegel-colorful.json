@@ -9246,6 +9246,7 @@
           [
             "cable_car",
             "gondola",
+            "mixed_lift",
             "goods",
             "chair_lift",
             "drag_lift",
@@ -9719,6 +9720,7 @@
           [
             "cable_car",
             "gondola",
+            "mixed_lift",
             "goods",
             "chair_lift",
             "drag_lift",
@@ -14539,14 +14541,6 @@
           "!=",
           [
             "get",
-            "disputed"
-          ],
-          true
-        ],
-        [
-          "!=",
-          [
-            "get",
             "maritime"
           ],
           true
@@ -14718,14 +14712,6 @@
             "admin_level"
           ],
           4
-        ],
-        [
-          "!=",
-          [
-            "get",
-            "disputed"
-          ],
-          true
         ],
         [
           "!=",
@@ -15133,54 +15119,30 @@
             "get",
             "amenity"
           ],
-          "arts_centre",
-          "base:icon-art_gallery",
-          "clinic",
-          "base:icon-doctor",
-          "courthouse",
-          "base:icon-justice",
-          "food_court",
-          "base:icon-restaurant",
-          "public_building",
-          "base:icon-town_hall",
-          "university",
-          "base:icon-college",
           "atm",
           "base:icon-atm",
           "bank",
           "base:icon-bank",
-          "bar",
-          "base:icon-bar",
           "bench",
           "base:icon-bench",
           "bicycle_rental",
           "base:icon-bicycle_share",
-          "biergarten",
-          "base:icon-beer_mug",
-          "cafe",
-          "base:icon-cafe",
           "car_rental",
           "base:icon-car_rental",
           "car_sharing",
           "base:icon-car_rental",
           "car_wash",
           "base:icon-car_wash",
-          "cinema",
-          "base:icon-cinema",
           "college",
           "base:icon-college",
           "community_centre",
           "base:icon-community",
-          "dentist",
-          "base:icon-dentist",
-          "doctors",
-          "base:icon-doctor",
+          "courthouse",
+          "base:icon-justice",
           "drinking_water",
           "base:icon-drinking_water",
           "embassy",
           "base:icon-embassy",
-          "fast_food",
-          "base:icon-fast_food",
           "fire_station",
           "base:icon-fire_station",
           "fountain",
@@ -15189,20 +15151,8 @@
           "base:icon-fuel_pump",
           "grave_yard",
           "base:icon-cemetery",
-          "hospital",
-          "base:icon-hospital",
           "hunting_stand",
           "base:icon-hunting_stand",
-          "library",
-          "base:icon-library",
-          "marketplace",
-          "base:icon-marketplace",
-          "nightclub",
-          "base:icon-nightclub",
-          "nursing_home",
-          "base:icon-nursing_home",
-          "pharmacy",
-          "base:icon-pill",
           "place_of_worship",
           [
             "match",
@@ -15234,30 +15184,66 @@
           "base:icon-post",
           "prison",
           "base:icon-prison",
-          "pub",
-          "base:icon-pint_glass",
+          "public_building",
+          "base:icon-town_hall",
           "recycling",
           "base:icon-recycling",
-          "restaurant",
-          "base:icon-restaurant",
           "school",
           "base:icon-school",
           "shelter",
           "base:icon-shelter",
           "telephone",
           "base:icon-telephone",
-          "theatre",
-          "base:icon-theater",
           "toilets",
           "base:icon-restrooms",
           "townhall",
           "base:icon-town_hall",
+          "university",
+          "base:icon-college",
           "vending_machine",
           "base:icon-vending_machine",
-          "veterinary",
-          "base:icon-veterinary",
           "waste_basket",
           "base:icon-waste_basket",
+          "bar",
+          "base:icon-bar",
+          "biergarten",
+          "base:icon-beer_mug",
+          "cafe",
+          "base:icon-cafe",
+          "fast_food",
+          "base:icon-fast_food",
+          "food_court",
+          "base:icon-restaurant",
+          "pub",
+          "base:icon-pint_glass",
+          "restaurant",
+          "base:icon-restaurant",
+          "marketplace",
+          "base:icon-marketplace",
+          "clinic",
+          "base:icon-doctor",
+          "dentist",
+          "base:icon-dentist",
+          "doctors",
+          "base:icon-doctor",
+          "hospital",
+          "base:icon-hospital",
+          "nursing_home",
+          "base:icon-nursing_home",
+          "pharmacy",
+          "base:icon-pill",
+          "veterinary",
+          "base:icon-veterinary",
+          "arts_centre",
+          "base:icon-art_gallery",
+          "cinema",
+          "base:icon-cinema",
+          "library",
+          "base:icon-library",
+          "nightclub",
+          "base:icon-nightclub",
+          "theatre",
+          "base:icon-theater",
           "base:transport-information"
         ],
         "text-font": [
@@ -15265,6 +15251,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15291,8 +15279,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -15389,6 +15375,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15415,8 +15403,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -15490,36 +15476,36 @@
             "get",
             "tourism"
           ],
-          "artwork",
-          "base:icon-artwork",
           "alpine_hut",
           "base:icon-chalet",
           "bed_and_breakfast",
           "base:icon-lodging",
-          "camp_site",
-          "base:icon-campsite",
-          "caravan_site",
-          "base:icon-caravan",
+          "chalet",
+          "base:icon-chalet",
           "guest_house",
           "base:icon-lodging",
           "hostel",
           "base:icon-lodging",
           "hotel",
           "base:icon-lodging",
-          "motel",
-          "base:icon-lodging",
-          "theme_park",
-          "base:icon-amusement_park",
-          "chalet",
-          "base:icon-chalet",
           "information",
           "base:transport-information",
-          "picnic_site",
-          "base:icon-picnic_site",
+          "motel",
+          "base:icon-lodging",
+          "artwork",
+          "base:icon-artwork",
+          "theme_park",
+          "base:icon-amusement_park",
           "viewpoint",
           "base:icon-viewpoint",
           "zoo",
           "base:icon-zoo",
+          "camp_site",
+          "base:icon-campsite",
+          "caravan_site",
+          "base:icon-caravan",
+          "picnic_site",
+          "base:icon-picnic_site",
           "base:transport-information"
         ],
         "text-font": [
@@ -15527,6 +15513,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15553,8 +15541,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -15695,6 +15681,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15721,8 +15709,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -15798,16 +15784,16 @@
           ],
           "lighthouse",
           "base:icon-lighthouse",
+          "surveillance",
+          "base:icon-surveillance",
+          "tower",
+          "base:icon-observation_tower",
           "wastewater_plant",
           "base:icon-wastewater",
           "water_well",
           "base:icon-drinking_water",
           "water_works",
           "base:icon-waterworks",
-          "surveillance",
-          "base:icon-surveillance",
-          "tower",
-          "base:icon-observation_tower",
           "watermill",
           "base:icon-watermill",
           "windmill",
@@ -15819,6 +15805,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15845,8 +15833,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -15933,6 +15919,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -15959,8 +15947,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -16034,12 +16020,12 @@
             "get",
             "emergency"
           ],
-          "defibrillator",
-          "base:icon-defibrillator",
           "fire_hydrant",
           "base:icon-hydrant",
           "phone",
           "base:icon-emergency_phone",
+          "defibrillator",
+          "base:icon-defibrillator",
           ""
         ],
         "text-font": [
@@ -16047,6 +16033,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -16073,8 +16061,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -16157,6 +16143,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -16183,8 +16171,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
@@ -16267,6 +16253,8 @@
         ]
       },
       "paint": {
+        "icon-color": "rgb(102,102,102)",
+        "text-color": "rgb(102,102,102)",
         "icon-opacity": [
           "interpolate",
           [
@@ -16293,8 +16281,6 @@
           18.5,
           0.4
         ],
-        "icon-color": "rgb(102,102,102)",
-        "text-color": "rgb(102,102,102)",
         "text-halo-color": "rgb(255,255,255)",
         "text-halo-width": 0.5,
         "text-halo-blur": 0.5
